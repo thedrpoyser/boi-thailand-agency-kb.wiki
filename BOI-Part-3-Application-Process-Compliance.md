@@ -1,4 +1,4 @@
-[Home](Home) | [Part 1](BOI-Part-1-Structure-Governance-Offices) | [Part 2](BOI-Part-2-Incentives-Eligible-Activities) | [Part 3](BOI-Part-3-Application-Process-Compliance) | [Part 4](BOI-Part-4-Foreign-Personnel-Visas-Stats-FAQ)
+[Home](Home) | [Part 1](BOI-Part-1-Structure-Governance-Offices) | [Part 2](BOI-Part-2-Incentives-Eligible-Activities) | [Part 3](BOI-Part-3-Application-Process-Compliance) | [Part 4](BOI-Part-4-Foreign-Personnel-Visas-Stats-FAQ) | [Part 5](BOI-Part-5-Single-Window-Bangkok-vs-Regional)
 
 ---
 
@@ -58,4 +58,4 @@ No numeric processing-timeline or fee amount found on any primary BOI page (thir
 
 ---
 
-[Home](Home) | [Part 1](BOI-Part-1-Structure-Governance-Offices) | [Part 2](BOI-Part-2-Incentives-Eligible-Activities) | [Part 3](BOI-Part-3-Application-Process-Compliance) | [Part 4](BOI-Part-4-Foreign-Personnel-Visas-Stats-FAQ)
+[Home](Home) | [Part 1](BOI-Part-1-Structure-Governance-Offices) | [Part 2](BOI-Part-2-Incentives-Eligible-Activities) | [Part 3](BOI-Part-3-Application-Process-Compliance) | [Part 4](BOI-Part-4-Foreign-Personnel-Visas-Stats-FAQ) | [Part 5](BOI-Part-5-Single-Window-Bangkok-vs-Regional)
