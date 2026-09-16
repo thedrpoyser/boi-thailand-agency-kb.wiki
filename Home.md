@@ -9,7 +9,7 @@ This knowledge base is in **five parts**:
 2. Incentives & eligible activities (Section 1-8 activity list, tax/non-tax incentives, investment zones)
 3. Application process & post-promotion compliance obligations (reporting, machinery/raw-material deadlines, project amendments, revocation triggers)
 4. Foreign personnel systems (e-Expert/Single Window, LTR full category detail, Smart Visa full category detail), statistics, publications, FAQ, and the verified 39-restricted-occupations list
-5. The standard (non-LTR, non-Smart Visa) Single Window visa/work-permit process, step by step — Bangkok versus the confirmed regional pilot locations (Chiang Mai, Phuket)
+5. The standard (non-LTR, non-Smart Visa) Single Window visa/work-permit process, step by step — the full Step A-J walkthrough plus the confirmed regional pilot locations (Chiang Mai, Phuket)
 
 ---
 
@@ -19,7 +19,7 @@ This knowledge base is in **five parts**:
 - [Part 2 — Incentives & Eligible Activities](BOI-Part-2-Incentives-Eligible-Activities)
 - [Part 3 — Application Process & Post-Promotion Compliance](BOI-Part-3-Application-Process-Compliance)
 - [Part 4 — Foreign Personnel Systems, Statistics, Publications, FAQ, Restricted Occupations](BOI-Part-4-Foreign-Personnel-Visas-Stats-FAQ)
-- [Part 5 — Single Window Process: Bangkok vs. Regional (Chiang Mai, Phuket)](BOI-Part-5-Single-Window-Bangkok-vs-Regional)
+- [Part 5 — Single Window Process](BOI-Part-5-Single-Window-Bangkok-vs-Regional)
 
 ---
 
